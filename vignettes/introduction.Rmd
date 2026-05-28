@@ -1,0 +1,105 @@
+---
+title: "Introduction to rgph2014tn"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Introduction to rgph2014tn}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Overview
+
+The **rgph2014tn** package provides delegation-level results from Tunisia's
+2014 General Population and Housing Census (*Recensement General de la
+Population et de l'Habitat*, RGPH). The data cover 264 delegations nested
+within 24 governorates and span 169 variables across seven thematic domains:
+demography, education, employment, migration, household characteristics,
+housing conditions, and proximity to public services.
+
+## Quick start
+
+```{r quick-start}
+library(rgph2014tn)
+
+# The master dataset loads lazily
+dim(rgph_master)
+head(rgph_master[, 1:6])
+```
+
+## Variable codebook
+
+Every variable is documented in a machine-readable codebook:
+
+```{r codebook}
+cb <- rgph_codebook()
+head(cb, 10)
+
+# Count variables by domain
+table(cb$domain)
+```
+
+## Disaggregated sheets
+
+The package ships 28 data sheets. The master dataset gives the
+total/both-sexes/communal aggregate; disaggregated sheets break these down
+by sex and milieu (urban/rural).
+
+```{r sheets}
+# List all available sheets
+rgph_sheets()
+
+# Load demographic sheet disaggregated by sex and milieu
+demo <- rgph_load_sheet("demo1")
+dim(demo)
+head(demo)
+```
+
+## Example: regional inequality
+
+```{r inequality, fig.width = 6, fig.height = 4}
+# Unemployment rate by governorate
+gov_unemp <- tapply(
+  rgph_master$pct_taux_chomage,
+  rgph_master$governorate,
+  mean, na.rm = TRUE
+)
+gov_unemp <- sort(gov_unemp, decreasing = TRUE)
+
+par(mar = c(5, 10, 2, 1))
+barplot(
+  gov_unemp,
+  horiz = TRUE, las = 1,
+  xlab = "Mean unemployment rate (%)",
+  main = "Unemployment by Governorate (RGPH 2014)",
+  col = "#2171b5",
+  cex.names = 0.7
+)
+```
+
+## Example: education and employment
+
+```{r scatter, fig.width = 5, fig.height = 5}
+with(rgph_master, {
+  plot(
+    pct_superieur_educ, pct_taux_chomage,
+    xlab = "% with higher education",
+    ylab = "Unemployment rate (%)",
+    pch = 19, col = adjustcolor("#2171b5", 0.5),
+    main = "Education vs. Unemployment"
+  )
+  abline(lm(pct_taux_chomage ~ pct_superieur_educ), col = "red", lwd = 2)
+})
+```
+
+## Data source
+
+All data were collected and published by the *Institut National de la
+Statistique* (INS) of Tunisia. See <https://www.ins.tn/> for the
+original census publications.

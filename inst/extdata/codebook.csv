@@ -1,0 +1,170 @@
+variable,label,domain,unit,denominator
+governorate,Governorate name (24 unique),geography,text,
+delegation_ar,Delegation name in Arabic,geography,text,
+delegation_fr,Delegation name in French,geography,text,
+pop_15plus,Population aged 15 and above,demography,count,
+pct_celibataire,Percent never married,demography,percent,pop 15+
+pct_marie,Percent married,demography,percent,pop 15+
+pct_veuf,Percent widowed,demography,percent,pop 15+
+pct_divorce,Percent divorced,demography,percent,pop 15+
+population,Total delegation population,demography,count,
+pct_0_4,Percent aged 0-4,demography,percent,total population
+pct_5_9,Percent aged 5-9,demography,percent,total population
+pct_10_14,Percent aged 10-14,demography,percent,total population
+pct_15_19,Percent aged 15-19,demography,percent,total population
+pct_20_29,Percent aged 20-29,demography,percent,total population
+pct_30_39,Percent aged 30-39,demography,percent,total population
+pct_40_49,Percent aged 40-49,demography,percent,total population
+pct_50_59,Percent aged 50-59,demography,percent,total population
+pct_60plus,Percent aged 60+,demography,percent,total population
+pop_10plus_educ,Population aged 10+ (education denominator),education,count,
+pct_neant_educ,Percent with no formal education,education,percent,pop 10+
+pct_primaire_educ,Percent with primary education,education,percent,pop 10+
+pct_secondaire_educ,Percent with secondary education,education,percent,pop 10+
+pct_superieur_educ,Percent with higher education,education,percent,pop 10+
+pct_analphabete_10plus,Illiteracy rate among pop 10+,education,percent,pop 10+
+pct_analph_jeunes_15_29,Youth illiteracy rate ages 15-29,education,percent,pop 15-29
+pct_scolarisation_6_14,School enrollment rate ages 6-14,education,percent,pop 6-14
+pct_scol_superieur_19_24,Higher education enrollment 19-24,education,percent,pop 19-24
+pct_internet_10plus,Internet usage rate among pop 10+,education,percent,pop 10+
+pop_15plus_econ,Population 15+ (economic denominator),employment,count,
+pct_actifs_occupes,Employed persons,employment,count,
+pct_chomeurs,Unemployed persons,employment,count,
+pct_taux_activite,Labor force participation rate,employment,percent,pop 15+
+pct_taux_emploi,Employment rate,employment,percent,pop 15+
+pct_taux_chomage,Unemployment rate,employment,percent,active pop
+occupes_15plus,Employed persons 15+,employment,count,
+pct_occ_neant,Pct employed with no education,employment,percent,employed 15+
+pct_occ_primaire,Pct employed with primary education,employment,percent,employed 15+
+pct_occ_secondaire,Pct employed with secondary education,employment,percent,employed 15+
+pct_occ_superieur,Pct employed with higher education,employment,percent,employed 15+
+occupes_sect,Total employed by sector (denominator),employment,count,
+pct_agriculture,Pct employed in agriculture,employment,percent,employed
+pct_mines_energie,Pct employed in mining and energy,employment,percent,employed
+pct_industrie,Pct employed in manufacturing,employment,percent,employed
+pct_batiment,Pct employed in construction,employment,percent,employed
+pct_commerce,Pct employed in commerce/trade,employment,percent,employed
+pct_transport,Pct employed in transport,employment,percent,employed
+pct_educ_sante_admin,"Pct employed in education, health, admin",employment,percent,employed
+pct_autres_services,Pct employed in other services,employment,percent,employed
+pct_non_declare_sect,Pct employed in undeclared sector,employment,percent,employed
+chomeurs_15plus,Unemployed persons 15+,employment,count,
+pct_chom_neant,Pct unemployed with no education,employment,percent,unemployed 15+
+pct_chom_primaire,Pct unemployed with primary,employment,percent,unemployed 15+
+pct_chom_secondaire,Pct unemployed with secondary,employment,percent,unemployed 15+
+pct_chom_superieur,Pct unemployed with higher education,employment,percent,unemployed 15+
+taux_chomage_diplomes_sup,Unemployment rate among higher ed graduates,employment,percent,higher ed graduates
+chomeurs_age_total,Total unemployed (age denominator),employment,count,
+pct_chom_15_19,Pct unemployed aged 15-19,employment,percent,unemployed
+pct_chom_20_24,Pct unemployed aged 20-24,employment,percent,unemployed
+pct_chom_25_29,Pct unemployed aged 25-29,employment,percent,unemployed
+pct_chom_30_34,Pct unemployed aged 30-34,employment,percent,unemployed
+pct_chom_35_39,Pct unemployed aged 35-39,employment,percent,unemployed
+pct_chom_40_44,Pct unemployed aged 40-44,employment,percent,unemployed
+pct_chom_45_49,Pct unemployed aged 45-49,employment,percent,unemployed
+pct_chom_50_59,Pct unemployed aged 50-59,employment,percent,unemployed
+pct_chom_60plus,Pct unemployed aged 60+,employment,percent,unemployed
+immigrants,International immigrants,migration,count,
+emigrants,International emigrants,migration,count,
+solde_migratoire,Net migration balance,migration,count,
+pct_mig_emploi,Pct migrating for employment,migration,percent,migrants
+pct_mig_logement,Pct migrating for housing,migration,percent,migrants
+pct_mig_mariage,Pct migrating for marriage,migration,percent,migrants
+pct_mig_famille,Pct migrating for family,migration,percent,migrants
+pct_mig_etudes,Pct migrating for studies,migration,percent,migrants
+pct_mig_autres,Pct migrating for other,migration,percent,migrants
+mig_inter_V2,Internal migration: in-migrants,migration,count,
+mig_inter_V3,Internal migration: out-migrants,migration,count,
+mig_inter_V4,Internal migration: non-migrants,migration,count,
+mig_inter_V5,Internal migration: net internal migration,migration,count,
+mig_inter_V6,Internal migration pct for employment,migration,percent,internal migrants
+mig_inter_V7,Internal migration pct for housing,migration,percent,internal migrants
+mig_inter_V8,Internal migration pct for marriage,migration,percent,internal migrants
+mig_inter_V9,Internal migration pct for family,migration,percent,internal migrants
+mig_inter_V10,Internal migration pct for studies,migration,percent,internal migrants
+mig_inter_V11,Internal migration pct for other,migration,percent,internal migrants
+pct_plus_1km_eau,Pct > 1 km from water source,household_water,percent,households
+pct_source_non_ctrl,Pct using uncontrolled water source,household_water,percent,households
+pct_autre_source,Pct using other water source,household_water,percent,households
+pct_source_publique,Pct using public water source,household_water,percent,households
+pct_eau_robinet,Pct with piped tap water,household_water,percent,households
+pct_gaz_chauffage,Pct using gas for heating,household_energy,percent,households
+pct_gaz_eau_chaude,Pct gas for hot water,household_energy,percent,households
+pct_gaz_cuisine,Pct gas for cooking,household_energy,percent,households
+pct_autre_eclairage,Pct non-electric lighting,household_energy,percent,households
+pct_electricite,Pct electricity access,household_energy,percent,households
+pct_prop_autre,Pct other property type,household_tenure,percent,households
+pct_prop_achat,Pct purchased property,household_tenure,percent,households
+pct_prop_auto_constr,Pct self-built property,household_tenure,percent,households
+pct_occup_autre,Pct other occupancy,household_tenure,percent,households
+pct_locataire,Pct renting,household_tenure,percent,households
+pct_proprietaire,Pct homeowners,household_tenure,percent,households
+pct_bibliotheque,Pct with home library,household_entertainment,percent,households
+pct_parabole,Pct with satellite dish,household_entertainment,percent,households
+pct_tv,Pct with television,household_entertainment,percent,households
+pct_radio,Pct with radio,household_entertainment,percent,households
+pct_voiture,Pct with car ownership,household_entertainment,percent,households
+pct_chauffage_central,Pct with central heating,household_equipment,percent,households
+pct_climatiseur,Pct with air conditioning,household_equipment,percent,households
+pct_lave_vaisselle,Pct with dishwasher,household_equipment,percent,households
+pct_machine_laver,Pct with washing machine,household_equipment,percent,households
+pct_cuisiniere,Pct with stove/oven,household_equipment,percent,households
+pct_refrigerateur,Pct with refrigerator,household_equipment,percent,households
+pct_internet_menage,Pct with household internet,household_communication,percent,households
+pct_ordinateur,Pct with computer,household_communication,percent,households
+pct_tel_portable,Pct with mobile phone,household_communication,percent,households
+pct_tel_fixe,Pct with landline phone,household_communication,percent,households
+pct_rudimentaire,Pct rudimentary dwellings,housing_type,percent,dwellings
+pct_appartement,Pct apartments,housing_type,percent,dwellings
+pct_villa_duplex,Pct villas/duplexes,housing_type,percent,dwellings
+pct_jumele,Pct semi-detached,housing_type,percent,dwellings
+pct_dar_arbi,Pct traditional house (dar arbi),housing_type,percent,dwellings
+pct_5pieces_plus,Pct with 5+ rooms,housing_rooms,percent,dwellings
+pct_4pieces,Pct with 4 rooms,housing_rooms,percent,dwellings
+pct_3pieces,Pct with 3 rooms,housing_rooms,percent,dwellings
+pct_2pieces,Pct with 2 rooms,housing_rooms,percent,dwellings
+pct_1piece,Pct with 1 room,housing_rooms,percent,dwellings
+pct_plus_200m2,Pct area > 200 m2,housing_area,percent,dwellings
+pct_150_199m2,Pct area 150-199 m2,housing_area,percent,dwellings
+pct_100_149m2,Pct area 100-149 m2,housing_area,percent,dwellings
+pct_50_99m2,Pct area 50-99 m2,housing_area,percent,dwellings
+pct_moins_50m2,Pct area < 50 m2,housing_area,percent,dwellings
+pct_en_construction,Pct under construction,housing_occupation,percent,dwellings
+pct_abandonne,Pct abandoned,housing_occupation,percent,dwellings
+pct_vacant,Pct vacant,housing_occupation,percent,dwellings
+pct_secondaire_log,Pct secondary/vacation,housing_occupation,percent,dwellings
+pct_occupe,Pct occupied,housing_occupation,percent,dwellings
+pct_assainissement,Pct with sewerage connection,housing_infrastructure,percent,dwellings
+pct_eau_potable_sonede,Pct with SONEDE drinking water,housing_infrastructure,percent,dwellings
+pct_gaz_naturel_log,Pct with natural gas,housing_infrastructure,percent,dwellings
+pct_electricite_steg,Pct with STEG electricity,housing_infrastructure,percent,dwellings
+nb_sans_cuisine,Number of dwellings without kitchen,housing_facilities,count,
+nb_sans_toilette,Number of dwellings without toilet,housing_facilities,count,
+nb_sans_sdb,Number of dwellings without bathroom,housing_facilities,count,
+pct_avec_cuisine,Pct with kitchen,housing_facilities,percent,dwellings
+pct_avec_toilette,Pct with toilet,housing_facilities,percent,dwellings
+pct_avec_sdb,Pct with bathroom,housing_facilities,percent,dwellings
+pct_ecole_plus2km,Pct > 2 km from primary school,distance_school,percent,dwellings
+pct_ecole_1_2km,Pct 1-2 km from primary school,distance_school,percent,dwellings
+pct_ecole_moins1km,Pct < 1 km from primary school,distance_school,percent,dwellings
+pct_jardin_plus2km,Pct > 2 km from kindergarten,distance_school,percent,dwellings
+pct_jardin_1_2km,Pct 1-2 km from kindergarten,distance_school,percent,dwellings
+pct_jardin_moins1km,Pct < 1 km from kindergarten,distance_school,percent,dwellings
+pct_lycee_plus2km,Pct > 2 km from lycee/high school,distance_school,percent,dwellings
+pct_lycee_1_2km,Pct 1-2 km from lycee/high school,distance_school,percent,dwellings
+pct_lycee_moins1km,Pct < 1 km from lycee/high school,distance_school,percent,dwellings
+pct_college_plus2km,Pct > 2 km from college/middle school,distance_college,percent,dwellings
+pct_college_1_2km,Pct 1-2 km from college/middle school,distance_college,percent,dwellings
+pct_college_moins1km,Pct < 1 km from college/middle school,distance_college,percent,dwellings
+pct_hopital_plus2km,Pct > 2 km from hospital,distance_health,percent,dwellings
+pct_hopital_1_2km,Pct 1-2 km from hospital,distance_health,percent,dwellings
+pct_hopital_moins1km,Pct < 1 km from hospital,distance_health,percent,dwellings
+pct_dispensaire_plus2km,Pct > 2 km from dispensary,distance_health,percent,dwellings
+pct_dispensaire_1_2km,Pct 1-2 km from dispensary,distance_health,percent,dwellings
+pct_dispensaire_moins1km,Pct < 1 km from dispensary,distance_health,percent,dwellings
+pct_sport_plus2km,Pct > 2 km from sports facility,distance_sports,percent,dwellings
+pct_sport_1_2km,Pct 1-2 km from sports facility,distance_sports,percent,dwellings
+pct_sport_moins1km,Pct < 1 km from sports facility,distance_sports,percent,dwellings
+pct_jeunes_plus2km,Pct > 2 km from youth center,distance_sports,percent,dwellings
+pct_jeunes_1_2km,Pct 1-2 km from youth center,distance_sports,percent,dwellings
+pct_jeunes_moins1km,Pct < 1 km from youth center,distance_sports,percent,dwellings
